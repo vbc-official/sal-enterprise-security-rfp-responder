@@ -1,0 +1,17 @@
+{
+  "name": "sal-enterprise-security-rfp-responder",
+  "displayName": "Answering Enterprise Security Questionnaires and RFPs Efficiently (Xử lý bảng hỏi bảo mật doanh nghiệp và hồ sơ RFP nhanh chóng, chính xác)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-enterprise-security-rfp-responder",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Answering Enterprise Security Questionnaires and RFPs Efficiently | Xử lý bảng hỏi bảo mật doanh nghiệp và hồ sơ RFP nhanh chóng, chính xác - Tăng tốc trả lời bảng câu hỏi bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-enterprise-security-rfp-responder (Xử lý bảng hỏi bảo mật doanh nghiệp và hồ sơ RFP nhanh chóng, chính xác) to my current task",
+    "Validate inputs and checklist for sal-enterprise-security-rfp-responder"
+  ]
+}
